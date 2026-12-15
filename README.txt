@@ -1,0 +1,1 @@
+Simpan foto kemasan produk yang benar dan legal digunakan di folder ini. Jangan memakai foto produk berbeda sebagai pengganti. Saat foto tersedia, tambahkan properti image pada data js/products.js dan tampilkan dengan elemen img.

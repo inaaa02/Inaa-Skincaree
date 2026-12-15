@@ -1,0 +1,1 @@
+document.getElementById("loginForm")?.addEventListener("submit",event=>{event.preventDefault();const form=event.currentTarget;if(!form.reportValidity())return;document.getElementById("authMessage").textContent="Form valid. Login sungguhan belum tersedia karena website belum terhubung ke backend.";form.reset();});
